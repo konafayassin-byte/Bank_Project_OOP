@@ -5,7 +5,7 @@ A console-based banking management system written in **C++** using **Object-Orie
 ## 📂 What's Inside
 
 * `Bank_Project_OOP.slnx` — Visual Studio solution file (supports `x64` and `x86`).
-* `Header/Bank_Project_OOP___[Project_3]/` — Main C++ project files, headers, and source code.
+* `Header/Bank_Project_OOP/` — Main C++ project files, headers, and source code.
 
 ## ✨ Features
 
